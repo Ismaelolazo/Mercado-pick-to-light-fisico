@@ -4,6 +4,8 @@ import urequests
 from wifi_lib import wifi_init
 from config import gondolas
 
+import utils.transport
+import utils.session
 # 1. Conexión a WiFi
 wifi_init()
 

@@ -6,6 +6,8 @@ import os
 import threading
 import time
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Inicializar Firebase
